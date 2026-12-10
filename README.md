@@ -1,4 +1,4 @@
-# Triet Le | Applied AI & Robotics Portfolio
+# Triet Le, Kameron Walters, Gerardo Nava | Applied AI & Robotics Portfolio
 
 I'm a student in the **Applied AI & Robotics** program at Houston City College. This portfolio features **Buddy**, a SunFounder PiDog robot dog that my team (Kameron Walters, Gerardo Nava and I) turned into a talking, joke-telling robot run by a local language model.
 
