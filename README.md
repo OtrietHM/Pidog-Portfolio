@@ -54,3 +54,4 @@ cd ~ && python pidog_ai_final.py      # then type: start the show
 ## Contact
 
 - **GitHub:** [@OtrietHM](https://github.com/OtrietHM)
+- **GitHub:** [kameronwalter1]9https://github.com/kameronwalters1
