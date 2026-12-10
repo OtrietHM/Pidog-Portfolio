@@ -2,15 +2,29 @@
 
 **Buddy** is a SunFounder PiDog V2 (Raspberry Pi, Robot HAT, 12 servos) that our team turned into a talking, joke-telling robot. It runs a **local language model** (Ollama, `llama3.2:1b`) entirely on the Pi, speaks with **Piper** text-to-speech, and turns the model's replies into real movement. Type **`start the show`** and Buddy walks to the "stage", does tricks, and performs three jokes the model writes on the spot.
 
+## 🎬 Final demo: Buddy's comedy show
+
 <p align="center">
-  <img src="media/demo_walking.gif" width="300" alt="Buddy walking on carpet">
-  <img src="media/demo_app_control.gif" width="300" alt="PiDog controlled from a phone">
+  <img src="media/final_show_walk.gif" width="260" alt="Buddy walking to the stage">
+  <img src="media/final_show_jokes.gif" width="260" alt="Buddy sitting and telling jokes">
 </p>
 
-Full-quality videos: [walking](media/demo_walking.mp4) · [phone app control](media/demo_app_control.mp4)
+▶️ **[Watch the full demo video (1.5 min, with sound)](media/final_comedy_show_demo.mp4)**: Buddy walks to the "stage", sits, warms up, and tells jokes written live by the language model.
+
+Earlier tests: [first walk](media/demo_walking.mp4) · [phone app control](media/demo_app_control.mp4)
 📑 Slides: [Buddy's comedy show (PDF)](docs/Buddy_Comedy_Show.pdf) · 📖 [Code walkthrough](code/buddy/CODE_WALKTHROUGH.md)
 
 ---
+
+## 👥 Team (Group 4)
+
+| Name | GitHub |
+|---|---|
+| Triet Le | [@OtrietHM](https://github.com/OtrietHM) |
+| Kameron Walters | [@kameronwalters1](https://github.com/kameronwalters1) |
+| Gerardo Nava | — |
+
+We assembled, calibrated, programmed and tested Buddy together.
 
 ## Problem
 
@@ -60,7 +74,7 @@ Connecting a language model to a physical robot is risky: models are creative bu
 
 - ✅ Fully assembled and calibrated PiDog. About **16 built-in actions** tested after calibration
 - ✅ Conversational LLM running **fully offline** on the Raspberry Pi, speaking out loud with Piper
-- ✅ **One-command comedy show:** scripted, exact movement plus LLM-written jokes
+- ✅ **One-command comedy show:** scripted, exact movement plus LLM-written jokes, recorded in the [final demo video](media/final_comedy_show_demo.mp4)
 - ✅ **Fixed the "forgetting" problem:** without pinning, the model lost its instructions after about 20 messages and stopped using the reply format. Pinning keeps the format working in long chats
 - ✅ **Fixed shutdown freezes:** quitting used to freeze the Pi's terminal and crash the servo library. The new `stop()` clears the queue and shuts the thread down cleanly or reports an error
 - ✅ Safety by design: the model can only *choose* from approved actions, and during jokes only gestures (wag, nod, bark, shake head, pant, surprise, fluster)
@@ -132,4 +146,4 @@ No external dataset. The language model (`llama3.2:1b`) is downloaded with `olla
 | Body wired, before the head | Top view: touch sensor and HAT | Finished build |
 
 ---
-*Group 4 team project, Applied AI & Robotics program. Built on the open-source [SunFounder pidog](https://github.com/sunfounder/pidog) library, [Ollama](https://ollama.com) and [Piper](https://github.com/rhasspy/piper).*
+*Group 4 team project by Triet Le, Kameron Walters and Gerardo Nava, Applied AI & Robotics program. Built on the open-source [SunFounder pidog](https://github.com/sunfounder/pidog) library, [Ollama](https://ollama.com) and [Piper](https://github.com/rhasspy/piper).*

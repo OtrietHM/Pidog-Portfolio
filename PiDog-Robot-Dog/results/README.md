@@ -6,7 +6,8 @@
 - One-command comedy show: intro, 10-step walk, sit, warm-up tricks, 3 LLM jokes, bow
 - Instruction-pinning fix: the model kept its reply format past the ~20 messages where it used to fail
 - Shutdown fix: Ctrl + C no longer freezes the terminal or crashes the servo library
-- Demo videos: [`../media/demo_walking.mp4`](../media/demo_walking.mp4), [`../media/demo_app_control.mp4`](../media/demo_app_control.mp4)
+- **Final demo:** [`../media/final_comedy_show_demo.mp4`](../media/final_comedy_show_demo.mp4) (full comedy show)
+- Earlier test videos: [`../media/demo_walking.mp4`](../media/demo_walking.mp4), [`../media/demo_app_control.mp4`](../media/demo_app_control.mp4)
 
 ## Example show log
 `run_show` prints a line for every step, for example:
