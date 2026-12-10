@@ -1,6 +1,6 @@
 # Triet Le | Applied AI & Robotics Portfolio
 
-I'm a student in the **Applied AI & Robotics** program at Houston City College. I build things that connect AI software to real hardware: robots that sense their surroundings, make decisions, and talk back.
+I'm a student in the **Applied AI & Robotics** program at Houston City College. This portfolio features **Buddy**, a SunFounder PiDog robot dog that my team turned into a talking, joke-telling robot run by a local language model.
 
 <p align="center">
   <img src="PiDog-Robot-Dog/media/demo_walking.gif" width="320" alt="Buddy the robot dog walking">
@@ -11,17 +11,15 @@ I'm a student in the **Applied AI & Robotics** program at Houston City College. 
 | Area | Tools |
 |---|---|
 | **Programming** | Python, Git/GitHub, Linux command line |
-| **Robotics** | Raspberry Pi, servo and motor control, ultrasonic, touch and grayscale sensors, SunFounder Robot HAT |
-| **AI / ML** | Local LLMs with Ollama (Llama 3.2), prompt design and few-shot examples, Piper text-to-speech, computer vision |
+| **Robotics** | Raspberry Pi, 12-servo quadruped control, ultrasonic and touch sensors, SunFounder Robot HAT, multithreaded movement queue |
+| **AI / ML** | Local LLMs with Ollama (Llama 3.2), prompt design and few-shot examples, Piper text-to-speech |
 | **Practices** | Sense → decide → act control loops, sensor calibration, safe shutdown, teamwork on hardware builds |
 
-## Featured projects
+## Featured project
 
 | Project | What it is | Highlights |
 |---|---|---|
 | ⭐ [**Buddy, the AI Robot Dog**](PiDog-Robot-Dog/) | SunFounder PiDog running a **local LLM** (Ollama `llama3.2:1b`) with Piper voice; team project | One-command **stand-up comedy show**, LLM replies turned into safe physical actions, fixes for prompt "forgetting" and shutdown freezes |
-| [**PiCar-X Robot Car**](PiCar-X-Robot-Car/) | Self-driving Raspberry Pi car | Obstacle avoidance, line following, cliff detection |
-| [**FridgeChef-Revival**](https://github.com/OtrietHM/FridgeChef-Revival) | Generative-AI app that turns what's in your fridge into recipes | Combines my earlier [FridgeVision](https://github.com/OtrietHM/fridge-vision) (food recognition) and [FridgeChef](https://github.com/OtrietHM/fridgechef) (recipe generation) projects; pitched as a startup idea |
 
 ## Repository structure
 
@@ -37,19 +35,12 @@ Triet-Le-AI-Robotics-Portfolio/
 │   ├── data/Data_Access.md
 │   ├── results/              CSV logs written by the scripts
 │   └── media/                build photos, demo videos and GIFs
-├── PiCar-X-Robot-Car/
-│   ├── README.md
-│   ├── requirements.txt
-│   ├── code/                 01_obstacle_avoid · 02_line_follow · 03_cliff_detect
-│   ├── data/Data_Access.md
-│   ├── results/
-│   └── media/
 └── docs/                     elevator pitch
 ```
 
 ## Quick start
 
-Every robot project runs on a Raspberry Pi with the SunFounder libraries installed. The full steps are in each project's README.
+Buddy runs on a Raspberry Pi with the SunFounder libraries and Ollama installed. The full steps are in the [PiDog README](PiDog-Robot-Dog/#how-to-run).
 
 ```bash
 git clone https://github.com/OtrietHM/Triet-Le-AI-Robotics-Portfolio.git
