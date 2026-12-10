@@ -1,0 +1,5 @@
+# Installed from GitHub on the Raspberry Pi (see README "How to run"):
+#   robot-hat -> https://github.com/sunfounder/robot-hat   (branch v2.0)
+#   vilib     -> https://github.com/sunfounder/vilib       (branch picamera2)
+#   picarx    -> https://github.com/sunfounder/picar-x     (branch v2.0)
+# No other packages needed for these scripts.

@@ -1,0 +1,10 @@
+# Buddy runs on a Raspberry Pi. These are installed with the commands in the
+# README ("How to run"), not with pip install -r:
+#
+#   robot-hat  -> https://github.com/sunfounder/robot-hat  (branch v2.0)
+#   vilib      -> https://github.com/sunfounder/vilib      (branch picamera2)
+#   pidog      -> https://github.com/sunfounder/pidog      (includes pidog.llm)
+#   Ollama     -> https://ollama.com  then: ollama pull llama3.2:1b
+#   Piper TTS voice: en_US-ryan-low   (used through the SunFounder voice example)
+#
+# No other Python packages are needed.
